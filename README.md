@@ -14,7 +14,7 @@ Control a BlinkStick USB LED from MetaForge experiment components via a local Py
 1. Install dependencies:
 
 ```bash
-pip3 install blinkstick pyusb
+sudo pip3 install blinkstick pyusb
 brew install libusb
 ```
 
